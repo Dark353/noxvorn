@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141426">
+  <meta name="description" content="MiniVerse’in bağımsız oyun geliştiricisi NOXVORN’un resmi web sitesi.">
+  <title>NOXVORN · MiniVerse</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 86% 2%, #332653, transparent 48%), #141426;
+      color: #f6f3ff;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { max-width: 57rem; margin: auto; padding: clamp(3rem, 12vw, 8rem) 1.5rem 3rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2.8rem, 11.5vw, 7rem); line-height: 1; letter-spacing: -.075em; }
+    header p { margin-top: 1rem; color: #a5f4d3; font-weight: 650; }
+    article {
+      margin-top: clamp(2.5rem, 8vw, 4.5rem);
+      padding: clamp(1.25rem, 5vw, 2.5rem);
+      border: 1px solid #53496e;
+      border-radius: 1.35rem;
+      background: #211d36;
+    }
+    h2 { font-size: clamp(1.9rem, 6vw, 2.75rem); line-height: 1.15; letter-spacing: -.035em; }
+    article p { margin-top: .85rem; max-width: 38rem; color: #e0d9f0; }
+    article p[lang] { color: #c3b8db; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin-top: 1.5rem; }
+    a { color: #c6f9e5; text-underline-offset: .2em; }
+    a:hover { color: #fff; }
+    a:focus-visible { outline: 2px solid #a5f4d3; outline-offset: 5px; }
+    .primary { display: inline-block; padding: .55rem 1rem; border-radius: .6rem; background: #a5f4d3; color: #141426; font-weight: 700; text-decoration: none; }
+    .primary:hover { background: #d2ffec; color: #141426; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NOXVORN</h1>
+      <p>Bağımsız oyun geliştiricisi <span lang="en">· Independent game developer</span></p>
+    </header>
+    <article aria-labelledby="miniverse">
+      <h2 id="miniverse">MiniVerse</h2>
+      <p>Refleks, hafıza ve bulmaca türlerinde dokuz kısa arcade oyunu. Kendi rekorunu geliştir ve çevrimiçi sıralamalarda skorlarını karşılaştır.</p>
+      <p lang="en">Nine quick arcade games across reflex, memory and puzzle challenges. Beat your personal best and compare scores on online leaderboards.</p>
+      <nav aria-label="MiniVerse bağlantıları">
+        <a class="primary" href="https://dark353.github.io/MiniVerse-privacy/">MiniVerse sitesi</a>
+        <a href="https://dark353.github.io/MiniVerse-privacy/support.html">Destek</a>
+        <a href="https://dark353.github.io/MiniVerse-privacy/privacy.html">Gizlilik</a>
+      </nav>
+    </article>
+  </main>
+</body>
+</html>
